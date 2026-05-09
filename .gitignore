@@ -1,0 +1,15 @@
+# Nimbus — .gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
+
+# Node (if you add a build step later)
+node_modules/
